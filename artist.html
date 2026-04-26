@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Artist Applications – Big Ink Bash 2026</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700&family=Barlow:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo" onclick="location.href='index.html'">BIG <span>INK</span> BASH</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="artist.html" class="active">Artist Applications</a></li>
+      <li><a href="trader.html">Trader Applications</a></li>
+      <li><a href="rides.html">Rides &amp; Attractions</a></li>
+      <li><a href="food.html">Food Vendors</a></li>
+      <li><a href="information.html">Information</a></li>
+      <li><a href="faqs.html">FAQ's</a></li>
+      <li><a href="competitions.html">Competitions</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="btn btn-outline" href="contact.html">Contact Us</a>
+      <a class="btn btn-sky pulse" href="tickets.html">Tickets</a>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="artist.html">Artist Applications</a>
+    <a href="trader.html">Trader Applications</a>
+    <a href="rides.html">Rides &amp; Attractions</a>
+    <a href="food.html">Food Vendors</a>
+    <a href="information.html">Information</a>
+    <a href="faqs.html">FAQ's</a>
+    <a href="competitions.html">Competitions</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="tickets.html" style="color:var(--sky)">🎟 Buy Tickets</a>
+  </div>
+</nav>
+
+  <div class="page-banner">
+    <p class="section-label">Join the Show</p>
+    <h1>ARTIST APPLICATIONS</h1>
+    <p style="color:var(--muted);margin-top:1rem;max-width:600px;margin-left:auto;margin-right:auto">Apply for your space at the Big Ink Bash – Carnival of Chaos 2026.</p>
+  </div>
+  <section>
+    <div class="container">
+      <div class="apply-layout">
+        <div class="apply-info">
+          <h2>Become Part of the Greatest Show on Skin</h2>
+          <p>We're looking for exceptional tattoo artists from all styles and backgrounds to join us at Hooton Lodge Farm for two incredible days of art, community, and creativity.</p>
+          <p>Each space includes your own booth area, a helper wristband, and access to all shared facilities. Limited spaces available — apply early to secure your spot.</p>
+          <div class="apply-perks">
+            <div class="apply-perk"><div class="perk-icon">🎪</div><div class="perk-text"><h4>Dedicated Booth Space</h4><p>Your own professional setup area included in the package.</p></div></div>
+            <div class="apply-perk"><div class="perk-icon">🏆</div><div class="perk-text"><h4>Competition Entry</h4><p>Compete across multiple categories and win Best of Show.</p></div></div>
+            <div class="apply-perk"><div class="perk-icon">🤝</div><div class="perk-text"><h4>One Helper Wristband</h4><p>Bring your assistant — additional wristbands available on the day.</p></div></div>
+            <div class="apply-perk"><div class="perk-icon">🖇️</div><div class="perk-text"><h4>Shared Facilities</h4><p>Sink access, waste disposal, and on-site support throughout.</p></div></div>
+          </div>
+          <div style="background:var(--card);border:1px solid var(--border);border-radius:8px;padding:1.5rem;font-size:.9rem;color:var(--muted)">
+            <strong style="color:var(--sky)">Important:</strong> All artists must hold valid local authority registration and follow all hygiene laws. Deposits are non-refundable. Balance due by 1st April 2026.
+          </div>
+        </div>
+        <div class="app-form" id="artistFormWrap">
+          <h3>Artist Application Form</h3>
+          <div class="form-row">
+            <div class="form-group"><label>First Name *</label><input type="text" placeholder="Jane" /></div>
+            <div class="form-group"><label>Last Name *</label><input type="text" placeholder="Doe" /></div>
+          </div>
+          <div class="form-group"><label>Email Address *</label><input type="email" placeholder="jane@example.com" /></div>
+          <div class="form-group"><label>Phone Number</label><input type="tel" placeholder="+44 7700 900000" /></div>
+          <div class="form-group"><label>Studio / Business Name</label><input type="text" placeholder="Your studio name" /></div>
+          <div class="form-group">
+            <label>Primary Style *</label>
+            <select>
+              <option value="">Select your style</option>
+              <option>Realism</option><option>Blackwork</option><option>Traditional</option>
+              <option>Neotraditional</option><option>Japanese</option><option>Watercolour</option>
+              <option>Geometric</option><option>Illustrative</option><option>Black &amp; Grey</option><option>Other</option>
+            </select>
+          </div>
+          <div class="form-group"><label>Portfolio / Instagram Link</label><input type="url" placeholder="https://instagram.com/youraccount" /></div>
+          <div class="form-group"><label>Tell us about yourself</label><textarea placeholder="Brief bio, experience, what you're hoping to bring to the show..."></textarea></div>
+          <button class="btn btn-sky" style="width:100%;padding:.9rem;font-size:1rem" onclick="submitForm('artistFormWrap','artistSuccess')">Submit Application</button>
+          <div class="form-success" id="artistSuccess">
+            <div class="check">✅</div>
+            <h3>APPLICATION RECEIVED!</h3>
+            <p>Thank you! We'll review your application and be in touch via email within 5 business days.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">BIG <span>INK</span> BASH</div>
+        <p>Step right up to the greatest show on skin! Welcome to the Big Ink Bash — this year's theme is nothing short of spectacular: Carnival of Chaos.</p>
+        <div style="margin-top:1.5rem">
+          <p style="font-family:var(--font-sub);font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--sky);margin-bottom:.6rem">Subscribe to our Newsletter</p>
+          <div class="newsletter">
+            <div class="newsletter-form">
+              <input type="email" placeholder="Your email address" />
+              <button>Go</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="information.html">Information</a></li>
+          <li><a href="faqs.html">FAQ's</a></li>
+          <li><a href="competitions.html">Competitions</a></li>
+          <li><a href="tickets.html">Tickets</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Applications</h4>
+        <ul>
+          <li><a href="artist.html">Artist</a></li>
+          <li><a href="trader.html">Trader</a></li>
+          <li><a href="rides.html">Rides &amp; Attractions</a></li>
+          <li><a href="food.html">Food Vendors</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <p style="color:var(--muted);font-size:.9rem;margin-top:1rem;line-height:1.7">biginkbash@gmail.com<br>Hooton Lodge Farm<br>Rotherham, S65 4TE</p>
+        <div class="social-links" style="margin-top:1rem">
+          <div class="social-link" title="Instagram">📷</div>
+          <div class="social-link" title="Facebook">📘</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Big Ink Bash. All Rights Reserved.</p>
+      <p style="color:var(--border)">Hooton Lodge Farm · S65 4TE · Rotherham</p>
+    </div>
+  </div>
+</footer>
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script>
+  function toggleMenu() {
+    const m = document.getElementById('mobileMenu');
+    const h = document.getElementById('hamburger');
+    m.classList.toggle('open');
+    h.classList.toggle('open');
+  }
+  function toggleFaq(item) {
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!wasOpen) item.classList.add('open');
+  }
+  function submitForm(formOrId, successId, btn) {
+    const form = typeof formOrId === 'string' ? document.getElementById(formOrId) : formOrId;
+    const required = form.querySelectorAll('input[type="text"], input[type="email"]');
+    let valid = true;
+    required.forEach(inp => {
+      if (!inp.value.trim()) { inp.style.borderColor = '#e05'; valid = false; }
+      else inp.style.borderColor = '';
+    });
+    if (!valid) return;
+    if (successId) {
+      const s = document.getElementById(successId);
+      if (s) { s.style.display = 'block'; form.querySelectorAll('.form-group, button.btn').forEach(el => el.style.display = 'none'); }
+    } else if (btn) {
+      btn.textContent = '✅ Submitted!';
+      btn.disabled = true;
+      btn.style.background = '#1a3';
+    }
+  }
+  window.addEventListener('scroll', () => {
+    document.getElementById('scrollTop').classList.toggle('visible', window.scrollY > 400);
+  });
+</script>
+</body>
+</html>

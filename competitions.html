@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Competitions – Big Ink Bash 2026</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@400;600;700&family=Barlow:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+
+</head>
+<body>
+<nav>
+  <div class="nav-inner">
+    <div class="nav-logo" onclick="location.href='index.html'">BIG <span>INK</span> BASH</div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="artist.html">Artist Applications</a></li>
+      <li><a href="trader.html">Trader Applications</a></li>
+      <li><a href="rides.html">Rides &amp; Attractions</a></li>
+      <li><a href="food.html">Food Vendors</a></li>
+      <li><a href="information.html">Information</a></li>
+      <li><a href="faqs.html">FAQ's</a></li>
+      <li><a href="competitions.html" class="active">Competitions</a></li>
+    </ul>
+    <div class="nav-actions">
+      <a class="btn btn-outline" href="contact.html">Contact Us</a>
+      <a class="btn btn-sky pulse" href="tickets.html">Tickets</a>
+    </div>
+    <div class="hamburger" id="hamburger" onclick="toggleMenu()">
+      <span></span><span></span><span></span>
+    </div>
+  </div>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a>
+    <a href="artist.html">Artist Applications</a>
+    <a href="trader.html">Trader Applications</a>
+    <a href="rides.html">Rides &amp; Attractions</a>
+    <a href="food.html">Food Vendors</a>
+    <a href="information.html">Information</a>
+    <a href="faqs.html">FAQ's</a>
+    <a href="competitions.html">Competitions</a>
+    <a href="contact.html">Contact Us</a>
+    <a href="tickets.html" style="color:var(--sky)">🎟 Buy Tickets</a>
+  </div>
+</nav>
+
+  <div class="page-banner">
+    <p class="section-label">Live Judging All Weekend</p>
+    <h1>COMPETITIONS</h1>
+    <p style="color:var(--muted);margin-top:1rem;max-width:600px;margin-left:auto;margin-right:auto">All tattoos entered must be started and completed during the event. Judging: Sat 5:30pm / Sun 5:30pm.</p>
+  </div>
+  <section>
+    <div class="container">
+      <div class="comp-day">
+        <div class="comp-day-title">SATURDAY CATEGORIES</div>
+        <p style="color:var(--muted);margin-bottom:2rem;font-size:.95rem">All tattoos must be started at the show.</p>
+        <div class="comp-grid">
+          <div class="comp-card"><div class="cat-label">Saturday</div><h3>Small Colour</h3><p>A strong use of colour in a compact format. Must be vibrant, smooth, and well-executed.</p><span class="size-badge">Under A5</span></div>
+          <div class="comp-card"><div class="cat-label">Saturday</div><h3>Small Black &amp; Grey</h3><p>Tonal and shaded black &amp; grey tattoo showing smooth gradients and clarity. Opaques allowed.</p><span class="size-badge">Under A5</span></div>
+          <div class="comp-card"><div class="cat-label">Saturday</div><h3>Blackwork</h3><p>Bold or fine linework, strong use of black, with or without stippled shading.</p><span class="size-badge">Any Size</span></div>
+          <div class="comp-card"><div class="cat-label">Saturday</div><h3>Traditional</h3><p>Classic bold lines, solid fill, and limited colour palettes true to traditional tattooing.</p><span class="size-badge">Any Size</span></div>
+          <div class="comp-card"><div class="cat-label">Saturday</div><h3>Small Carnival Chaos</h3><p>Any tattoo featuring Carnival-themed imagery — clowns, circus, sideshow, etc.</p><span class="size-badge">Under A5</span></div>
+          <div class="comp-card"><div class="cat-label">Saturday</div><h3>Best Booth</h3><p>Awarded to the most eye-catching, creative, and engaging booth setup. Show off your space and style!</p><span class="size-badge">Special Award</span></div>
+        </div>
+        <div class="comp-grand" style="margin-top:2rem">
+          <h3>🏆 BEST OF SATURDAY</h3>
+          <p>All 1st place winners from Saturday categories automatically enter this special category.</p>
+        </div>
+      </div>
+      <div class="comp-day">
+        <div class="comp-day-title">SUNDAY CATEGORIES</div>
+        <p style="color:var(--muted);margin-bottom:2rem;font-size:.95rem">These tattoos may be started on Saturday and completed by Sunday.</p>
+        <div class="comp-grid">
+          <div class="comp-card"><div class="cat-label">Sunday</div><h3>Large Colour</h3><p>Larger-scale piece with bold or muted colours, smooth blends, and packed saturation.</p><span class="size-badge">Over A5</span></div>
+          <div class="comp-card"><div class="cat-label">Sunday</div><h3>Large Black &amp; Grey</h3><p>Detailed black &amp; grey tattoo using tones, shading, and soft blends to create depth. Opaques allowed.</p><span class="size-badge">Over A5</span></div>
+          <div class="comp-card"><div class="cat-label">Sunday</div><h3>Neotraditional</h3><p>A modern twist on traditional style using 3D elements, rich palettes, and smooth shading.</p><span class="size-badge">Any Size</span></div>
+          <div class="comp-card"><div class="cat-label">Sunday</div><h3>Japanese</h3><p>Tattoos inspired by traditional Japanese motifs focusing on composition, flow, and storytelling.</p><span class="size-badge">Any Size</span></div>
+          <div class="comp-card"><div class="cat-label">Sunday</div><h3>Healed</h3><p>Open to all styles. Cannot be fresh — must be 100% healed. Any size permitted.</p><span class="size-badge">Any Size · Healed</span></div>
+          <div class="comp-card"><div class="cat-label">Sunday</div><h3>Large Carnival Chaos</h3><p>Larger tattoos featuring Carnival-themed imagery — big tops, ringmasters, creatures of the show, and more.</p><span class="size-badge">Over A5</span></div>
+          <div class="comp-card"><div class="cat-label">Sunday</div><h3>Anime</h3><p>Bold colour, clean lines and iconic characters inspired by Japanese pop culture.</p><span class="size-badge">Any Size</span></div>
+        </div>
+        <div class="comp-grand" style="margin-top:2rem">
+          <h3>🏆 BEST OF SUNDAY</h3>
+          <p>All 1st place winners from Sunday categories automatically enter this special category.</p>
+        </div>
+      </div>
+      <div class="comp-grand">
+        <h3>⭐ BEST OF SHOW</h3>
+        <p>Best of Saturday and Best of Sunday battle it out to be crowned the ultimate — <strong style="color:var(--white)">Best of Show!</strong></p>
+      </div>
+    </div>
+  </section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="logo">BIG <span>INK</span> BASH</div>
+        <p>Step right up to the greatest show on skin! Welcome to the Big Ink Bash — this year's theme is nothing short of spectacular: Carnival of Chaos.</p>
+        <div style="margin-top:1.5rem">
+          <p style="font-family:var(--font-sub);font-size:.75rem;letter-spacing:.15em;text-transform:uppercase;color:var(--sky);margin-bottom:.6rem">Subscribe to our Newsletter</p>
+          <div class="newsletter">
+            <div class="newsletter-form">
+              <input type="email" placeholder="Your email address" />
+              <button>Go</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="information.html">Information</a></li>
+          <li><a href="faqs.html">FAQ's</a></li>
+          <li><a href="competitions.html">Competitions</a></li>
+          <li><a href="tickets.html">Tickets</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Applications</h4>
+        <ul>
+          <li><a href="artist.html">Artist</a></li>
+          <li><a href="trader.html">Trader</a></li>
+          <li><a href="rides.html">Rides &amp; Attractions</a></li>
+          <li><a href="food.html">Food Vendors</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+        <p style="color:var(--muted);font-size:.9rem;margin-top:1rem;line-height:1.7">biginkbash@gmail.com<br>Hooton Lodge Farm<br>Rotherham, S65 4TE</p>
+        <div class="social-links" style="margin-top:1rem">
+          <div class="social-link" title="Instagram">📷</div>
+          <div class="social-link" title="Facebook">📘</div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Big Ink Bash. All Rights Reserved.</p>
+      <p style="color:var(--border)">Hooton Lodge Farm · S65 4TE · Rotherham</p>
+    </div>
+  </div>
+</footer>
+<button class="scroll-top" id="scrollTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
+<script>
+  function toggleMenu() {
+    const m = document.getElementById('mobileMenu');
+    const h = document.getElementById('hamburger');
+    m.classList.toggle('open');
+    h.classList.toggle('open');
+  }
+  function toggleFaq(item) {
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!wasOpen) item.classList.add('open');
+  }
+  function submitForm(formOrId, successId, btn) {
+    const form = typeof formOrId === 'string' ? document.getElementById(formOrId) : formOrId;
+    const required = form.querySelectorAll('input[type="text"], input[type="email"]');
+    let valid = true;
+    required.forEach(inp => {
+      if (!inp.value.trim()) { inp.style.borderColor = '#e05'; valid = false; }
+      else inp.style.borderColor = '';
+    });
+    if (!valid) return;
+    if (successId) {
+      const s = document.getElementById(successId);
+      if (s) { s.style.display = 'block'; form.querySelectorAll('.form-group, button.btn').forEach(el => el.style.display = 'none'); }
+    } else if (btn) {
+      btn.textContent = '✅ Submitted!';
+      btn.disabled = true;
+      btn.style.background = '#1a3';
+    }
+  }
+  window.addEventListener('scroll', () => {
+    document.getElementById('scrollTop').classList.toggle('visible', window.scrollY > 400);
+  });
+</script>
+</body>
+</html>
